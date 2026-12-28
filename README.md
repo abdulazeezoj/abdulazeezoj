@@ -1,68 +1,22 @@
-<h1 align="center">Abdulazeez Jimoh</h1>
+# Abdulazeez Jimoh
 
-<p align="center"><strong>Full-Stack AI Engineer</strong> | Building production AI systems from idea to deployment</p>
+**Full-Stack Software & AI Engineer** · Nigeria (UTC+1)
 
-<p align="center">📍 Lagos, Nigeria • 🌍 Remote-first • 📧 <a href="mailto:abdulazeezojimoh@gmail.com">abdulazeezojimoh@gmail.com</a> • 💼 <a href="https://linkedin.com/in/abdulazeez-oj">LinkedIn</a></p>
+I build web products, backend services and AI systems. Since 2021, I’ve worked with international teams on projects ranging from document search for financial consultants to publishing research at Ahmadu Bello University.
 
----
+[Portfolio](https://abdulazeezoj.github.io/) · [Résumé](https://abdulazeezoj.github.io/about/#resume) · [LinkedIn](https://linkedin.com/in/abdulazeez-oj) · [Email](mailto:abdulazeezojimoh@gmail.com)
 
-## What I Do
+## Selected work
 
-I build complete AI systems, from backend APIs and ML pipelines to frontend interfaces and cloud deployment. Not prototypes or demos, but production systems serving hundreds of users, processing thousands of queries, with proper monitoring and scalability.
+- **SanCopilot** — I built the web app and API and worked on the AWS deployment and Outlook integration. The assistant served more than 800 financial consultants. [Case study](https://abdulazeezoj.github.io/projects/sancopilot/)
+- **F13 Datastore** — I worked on document ingestion, hybrid search and access controls for a self-hosted document platform at Vectuan.ai. [Case study](https://abdulazeezoj.github.io/projects/f13-datastore/)
+- **ReproGuide** — At Omdena, I built the React interface and FastAPI backend for an assistant that helps farmers find the relevant page in a manual. [Case study](https://abdulazeezoj.github.io/projects/reproguide/)
+- **JOSSDA** — I built the website the Department of Statistics at Ahmadu Bello University uses to publish its journal. Readers can find articles by topic, author or date. [Live journal](https://jossda.com.ng/)
 
-Currently shipping **SanCopilot** at Intermediate Data Systems: a RAG-based knowledge assistant serving 800+ financial consultants. I've built the full stack: AWS infrastructure (ECS, Bedrock, RDS), agentic workflows with Claude Sonnet 4.5, compliance guardrails, persistent state management, and the frontend interfaces. We've cut research time by 75% and reduced operational costs by 30%.
+## Code you can explore
 
-My work spans the full stack: backend architecture for LLM applications, retrieval systems with vector databases, React/Next.js interfaces, cloud infrastructure, and the deployment pipelines that keep everything running reliably.
+- [brupy](https://github.com/abdulazeezoj/brupy) generates FastAPI and Flask applications with migrations, tests and background jobs.
+- [MaHanya](https://github.com/abdulazeezoj/maihanya) compares traffic signal controllers in a SUMO simulation using synthetic traffic counts.
+- [GridScope](https://github.com/abdulazeezoj/gridscope) contains my work on the Omdena SurplusMap challenge. I worked on the serverless inference API, deployment and tests for detecting power infrastructure in satellite images.
 
-## What I've Shipped
-
-**SanCopilot** - Enterprise Knowledge Assistant
-- Serves 800+ financial consultants with intelligent Q&A and content drafting
-- 75% reduction in research time, 30% operational cost savings
-- AWS infrastructure: ECS, Bedrock (Claude Sonnet 4.5), RDS PostgreSQL
-- Fine-grained RBAC, compliance guardrails, regulatory adherence
-
-**ReproGuide** - Agricultural AI Assistant
-- RAG system over 500+ pages of USDA manuals with citation-grounded answers
-- 90% retrieval accuracy using React, FastAPI, Qdrant
-- Deployed via Nginx on GCP Compute Engine
-
-**RetroRehab** - Computer Vision Rehabilitation
-- Real-time body tracking using MediaPipe, eliminating $300 wearable sensors
-- Sub-100ms latency, 60% improvement in patient adherence
-- AWS EC2 deployment with Application Load Balancer
-
-**GridScope** - Satellite Infrastructure Detection
-- YOLOv5x model achieving 74% mAP for power grid mapping
-- Serverless AWS Lambda API for scalable geospatial inference
-
-## Tech Stack
-
-**Languages:** Python, TypeScript/JavaScript  
-**AI/ML:** LangChain, LangGraph, OpenAI, Claude, Bedrock, HuggingFace, YOLOv8, PyTorch, TensorFlow  
-**Backend:** FastAPI, Node.js, REST APIs, SQLModel  
-**Frontend:** React, Next.js, Tailwind CSS, Shadcn UI  
-**Infrastructure:** AWS (ECS, ECR, RDS, OpenSearch, Lambda), Azure (AI Search, Container Apps), Docker, Nginx  
-**Data:** PostgreSQL, MongoDB, Qdrant, Azure AI Search, OpenSearch  
-**DevOps:** GitHub Actions, Azure DevOps, Docker Compose, Linux
-
-## Background
-
-Started building AI systems in 2021 through Omdena innovation challenges with zero prior AI experience. Converted open-source contributions into paid contracts, eventually landing at Intermediate Data Systems. Since then, I've shipped 6+ production systems across healthcare, agriculture, finance, and environmental monitoring.
-
-I'm finishing a BSc in Computer Science at Ahmadu Bello University (4.51/5.0 GPA, graduating September 2026) while working full-time.
-
-## Current Focus
-
-Exploring opportunities with teams building AI products that real users depend on. Particularly interested in:
-
-- Full-stack AI applications with RAG architectures
-- LLM observability and evaluation pipelines
-- Agentic workflows and function-calling systems
-- Production computer vision applications
-
-Open to contract or full-time remote opportunities with startups shipping AI products. If you need someone who can handle the full stack (from ML models and backend APIs to interfaces and deployment), let's talk.
-
----
-
-**📬 Reach out:** [Email](mailto:abdulazeezojimoh@gmail.com) • [LinkedIn](https://linkedin.com/in/abdulazeez-oj)
+I’m interested in long-term software engineering roles, contracts and technical consulting. [Get in touch](mailto:abdulazeezojimoh@gmail.com).
